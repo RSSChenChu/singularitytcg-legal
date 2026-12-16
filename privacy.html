@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow">
+<title>Política de Privacidad · SingularityTCG</title>
+<link rel="icon" type="image/png" href="logo.png">
+<style>
+  :root { --bg: #141519; --panel: #1B1C22; --line: #2A2C35; --text: #F4F4F5; --muted: #A1A1AA; --accent: #E11D48; --accent-soft: #FB7185; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; overflow-wrap: break-word; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; gap: 12px; padding-top: 16px; padding-bottom: 16px; }
+  header img { width: 40px; height: 40px; border-radius: 10px; flex: none; }
+  .brand { font-weight: 700; font-size: 1.05rem; color: var(--text); text-decoration: none; margin-right: auto; }
+  .lang a { color: var(--muted); text-decoration: none; font-size: .9rem; padding: 4px 2px; }
+  .lang a[aria-current="true"] { color: var(--text); font-weight: 600; }
+  main { padding: 8px 0 40px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 28px 0 6px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 20px 0 6px; }
+  p, ul, ol { margin: 0 0 14px; }
+  ul, ol { padding-left: 1.3em; }
+  li { margin: 4px 0; }
+  a { color: var(--accent-soft); }
+  a:hover { color: #FDA4AF; }
+  .lead { color: var(--muted); margin-bottom: 20px; }
+  .note { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; padding: 12px 14px; margin: 16px 0; }
+  .table { width: 100%; overflow-x: auto; margin: 0 0 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: .93rem; min-width: 460px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .9em; background: var(--panel); padding: 1px 5px; border-radius: 4px; }
+  .en { margin-top: 48px; border-top: 2px solid var(--accent); }
+  .en h2 { border-top: 0; }
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+  footer .wrap { padding-top: 20px; padding-bottom: 28px; }
+  footer nav a { margin-right: 14px; display: inline-block; padding: 4px 0; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="logo.png" alt="" width="40" height="40">
+    <a class="brand" href="privacy.html">SingularityTCG</a>
+    <span class="lang"><a href="#top" aria-current="true" lang="es">ES</a> | <a href="#en" lang="en">EN</a></span>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+<h1>Política de Privacidad</h1>
+<p class="lead">Cómo trata SingularityTCG (la app para escanear, catalogar y valorar cartas Pokémon TCG) tus datos personales. Esta política describe lo que la app hace hoy; si eso cambia, la actualizaremos antes.</p>
+
+<div class="note">Resumen: las fotos de la cámara se analizan en tu teléfono y no se suben a ningún servidor. Guardamos tu cuenta y tu colección para sincronizarlas, no vendemos tus datos ni los usamos para publicidad, y puedes borrar tu cuenta y todo su contenido desde la propia app.</div>
+
+<h2 id="responsable">1. Responsable del tratamiento</h2>
+<p>Responsable: <strong>Shenchu Jin (SingularityTCG)</strong>, titular y desarrollador de SingularityTCG.<br>
+Contacto para privacidad: <a href="mailto:stcgsingularitytcg@gmail.com">stcgsingularitytcg@gmail.com</a></p>
+
+<h2 id="datos">2. Qué datos tratamos</h2>
+<h3>2.1 Cuenta y autenticación</h3>
+<ul>
+  <li><strong>Correo electrónico y contraseña.</strong> Los gestiona Supabase Auth. La contraseña se guarda solo como hash; nunca la vemos ni la almacenamos en claro.</li>
+  <li><strong>Verificación en dos pasos (opcional).</strong> Si la activas, Supabase Auth registra un factor TOTP vinculado a tu app de autenticación. Al activarla se generan 8 códigos de recuperación de un solo uso que solo se te muestran una vez: guardamos únicamente un hash con sal de cada código (nunca el código), y para limitar intentos registramos durante 2 días cada intento de uso (fecha y dirección IP). Los códigos se borran al desactivar la verificación en dos pasos, al usar uno de ellos o al eliminar la cuenta.</li>
+  <li><strong>Perfil (opcional):</strong> nombre de usuario, nombre, biografía, foto de perfil (se sube como imagen JPEG reducida a un almacenamiento de archivos de Supabase), divisa preferida e idioma del catálogo.</li>
+</ul>
+
+<h3>2.2 Tu colección y uso de la app</h3>
+<ul>
+  <li><strong>Portfolios y cartas:</strong> qué cartas tienes, cantidad, edición, estado, gradeo (empresa y nota) y, si lo indicas, precio y divisa de compra.</li>
+  <li><strong>Lista de deseos:</strong> cartas, precio objetivo y nota personal.</li>
+  <li><strong>Alertas de precio:</strong> carta, edición, dirección y precio objetivo, y cuándo se disparó.</li>
+  <li><strong>Plan y suscripción:</strong> plan (Básico o Pro), estado, fecha de fin del periodo, si se renueva automáticamente y los identificadores de la compra en Google Play (token de compra, producto, plan base y número de pedido), para comprobarla con Google y mantener tu plan al día. No recibimos ni guardamos tus datos de pago.</li>
+  <li><strong>Contadores de uso:</strong> escaneos consumidos en el día según tu plan y contadores técnicos de límite de peticiones (por cuenta y por dirección IP) para evitar abusos.</li>
+</ul>
+
+<h3>2.3 Seguridad de inicio de sesión</h3>
+<ul>
+  <li><strong>Dispositivos conocidos.</strong> Tras cada inicio de sesión completo, la app envía un identificador aleatorio de la instalación. En el servidor solo se guarda su hash SHA-256 combinado con tu id de usuario, junto con el modelo del dispositivo (p. ej. fabricante y modelo), la última dirección IP y las fechas de primer y último uso. Máximo 50 dispositivos por cuenta.</li>
+  <li><strong>Correos de seguridad.</strong> Si inicias sesión desde un dispositivo nuevo te avisamos por correo (dispositivo, fecha y una IP aproximada, no la completa), con un máximo de 5 avisos al día. También recibes correos de confirmación de registro, restablecimiento de contraseña, cambio de contraseña o de correo, y activación o desactivación de la verificación en dos pasos, también cuando se desactiva por usar un código de recuperación.</li>
+</ul>
+
+<h3>2.4 Escáner y cámara</h3>
+<ul>
+  <li>El permiso de <strong>cámara</strong> se usa solo para escanear cartas. Las imágenes (de la cámara o elegidas con el selector de fotos del sistema) se procesan <strong>en el propio dispositivo</strong> con el reconocimiento de texto de Google ML Kit, que funciona sin conexión.</li>
+  <li>Las fotos <strong>no se suben</strong> a ningún servidor. Para identificar la carta, la app envía al servidor solo lo que ha leído (número de colección, código de set, nombre) y una huella visual numérica de 64 bits de la ilustración, que no permite reconstruir la imagen.</li>
+  <li>Las capturas temporales se guardan en la caché privada de la app y se borran al cerrar sesión.</li>
+</ul>
+
+<h3>2.5 Datos que se quedan en tu teléfono</h3>
+<ul>
+  <li>La app guarda una copia local de tu colección, lista de deseos, historial de precios y catálogo (base de datos Room) para funcionar sin conexión, y tu sesión en almacenamiento cifrado del sistema.</li>
+  <li>La copia de seguridad automática de Android está desactivada para esta app.</li>
+  <li>Las <strong>exportaciones</strong> (CSV o JSON) se guardan donde tú elijas con el selector de archivos del sistema; a partir de ahí las controlas tú.</li>
+  <li>Las <strong>alertas de precio</strong> se comprueban periódicamente desde la app y se muestran como notificación local (permiso de notificaciones). No usamos servicios de notificaciones push.</li>
+</ul>
+
+<h3>2.6 Lo que no hacemos</h3>
+<ul>
+  <li>No integramos SDK de publicidad, de analítica de terceros ni de informes de fallos (como Firebase o Crashlytics).</li>
+  <li>La app incluye un módulo propio de métricas de uso (aperturas, pantallas, duración de sesión), <strong>desactivado por defecto</strong>, que solo enviaría datos con tu consentimiento. La versión actual no ofrece la opción de activarlo, así que no envía ninguna métrica. Si la añadimos, te pediremos permiso y actualizaremos esta política.</li>
+  <li>No pedimos ubicación, contactos, micrófono ni acceso general a tus archivos.</li>
+</ul>
+
+<h2 id="finalidades">3. Para qué los usamos y base legal (RGPD)</h2>
+<div class="table"><table>
+  <thead><tr><th>Finalidad</th><th>Base legal</th></tr></thead>
+  <tbody>
+    <tr><td>Crear y mantener tu cuenta, sincronizar tu colección, lista de deseos, portfolios y alertas, identificar cartas escaneadas.</td><td>Ejecución del contrato (art. 6.1.b RGPD).</td></tr>
+    <tr><td>Gestionar planes de pago y suscripciones.</td><td>Ejecución del contrato (art. 6.1.b) y obligaciones legales contables y fiscales (art. 6.1.c).</td></tr>
+    <tr><td>Proteger tu cuenta: registro de dispositivos, avisos de nuevo inicio de sesión y de cambios de seguridad, verificación en dos pasos, reautenticación antes de borrar la cuenta.</td><td>Interés legítimo en la seguridad del servicio y de tu cuenta (art. 6.1.f) y ejecución del contrato.</td></tr>
+    <tr><td>Límites de peticiones y cuotas por plan para evitar abusos y extracción masiva de datos.</td><td>Interés legítimo (art. 6.1.f).</td></tr>
+    <tr><td>Métricas de uso opcionales (hoy inactivas).</td><td>Consentimiento (art. 6.1.a), revocable en cualquier momento.</td></tr>
+  </tbody>
+</table></div>
+<p>No tomamos decisiones automatizadas con efectos jurídicos sobre ti ni elaboramos perfiles con fines comerciales.</p>
+
+<h2 id="encargados">4. Con quién se comparten (encargados y terceros)</h2>
+<p><strong>No vendemos ni cedemos tus datos</strong>, ni los compartimos con fines publicitarios. Solo intervienen los proveedores necesarios para prestar el servicio:</p>
+<ul>
+  <li><strong>Supabase</strong>: alojamiento, base de datos, autenticación, almacenamiento de archivos (foto de perfil) y funciones de servidor.</li>
+  <li><strong>Google Play (facturación)</strong>: cobra las suscripciones y gestiona renovaciones, impuestos, reembolsos y cancelaciones. Introduces tus datos de pago en Google Play, no en la app; Google actúa como responsable de sus propios tratamientos según su política de privacidad. Nosotros solo recibimos de Google el identificador y el estado de tu suscripción.</li>
+  <li><strong>Google (Gmail SMTP)</strong>: envío de correos de seguridad como el aviso de nuevo dispositivo.</li>
+  <li><strong>Google Play</strong>: distribución de la app y, si lo usas, el diálogo de valoración integrado.</li>
+  <li><strong>Servidores de imágenes de cartas</strong> (por ejemplo TCGdex, pokemontcg.io y la CDN de TCGplayer): la app descarga de ellos las imágenes del catálogo, por lo que reciben los datos técnicos habituales de cualquier petición web (como tu dirección IP). No les enviamos datos de tu cuenta.</li>
+</ul>
+<p>Podemos revelar datos si una ley o una autoridad competente lo exige.</p>
+
+<h2 id="transferencias">5. Transferencias internacionales</h2>
+<p>Algunos proveedores (por ejemplo Supabase o Google) pueden tratar datos fuera del Espacio Económico Europeo, en particular en Estados Unidos. En ese caso, la transferencia se ampara en las garantías que ofrecen dichos proveedores, como las cláusulas contractuales tipo de la Comisión Europea o el Marco de Privacidad de Datos UE-EE. UU. cuando el proveedor está adherido.</p>
+
+<h2 id="conservacion">6. Cuánto tiempo los conservamos</h2>
+<ul>
+  <li><strong>Cuenta, perfil, colección, lista de deseos, alertas y suscripción:</strong> mientras tengas la cuenta. Al eliminarla se borran de inmediato (ver <a href="delete-account.html">Eliminación de cuenta</a>).</li>
+  <li><strong>Dispositivos conocidos:</strong> se eliminan tras 365 días sin uso (y los más antiguos si superas 50).</li>
+  <li><strong>Contadores de avisos de seguridad:</strong> 7 días. <strong>Contadores de límite de peticiones:</strong> ventanas de un minuto y de un día.</li>
+  <li><strong>Métricas de uso (si algún día las activas):</strong> como máximo 180 días.</li>
+  <li><strong>Copias técnicas internas</strong> que hacemos antes de cambios de mantenimiento de la base de datos: como máximo 60 días.</li>
+  <li><strong>Notificaciones de Google Play sobre tu suscripción</strong> (identificador del mensaje, tipo y fecha): 30 días. Los pedidos y recibos los conserva Google según su política y la normativa aplicable.</li>
+  <li>Los proveedores pueden conservar registros técnicos y copias de seguridad de su plataforma durante sus propios ciclos limitados.</li>
+</ul>
+
+<h2 id="seguridad">7. Seguridad</h2>
+<ul>
+  <li>Conexiones cifradas (HTTPS/TLS) entre la app y el servidor.</li>
+  <li>Seguridad a nivel de fila en la base de datos: cada cuenta solo puede leer y modificar sus propios datos. Las tablas de seguridad (dispositivos, contadores) no son accesibles desde la app.</li>
+  <li>Identificadores de dispositivo guardados solo como hash; sesión guardada en almacenamiento cifrado del teléfono.</li>
+  <li>Verificación en dos pasos opcional y nueva introducción de la contraseña o del código antes de borrar la cuenta.</li>
+  <li>Al cerrar sesión, la app borra del teléfono la base de datos local, las cachés y las capturas.</li>
+  <li>Los datos de tarjeta nunca pasan por la app ni por nuestros servidores.</li>
+</ul>
+<p>Ningún sistema es infalible; si detectamos una brecha que afecte a tus datos, actuaremos según el RGPD, incluida la notificación a la autoridad y a ti cuando proceda.</p>
+
+<h2 id="derechos">8. Tus derechos</h2>
+<p>Puedes ejercer en cualquier momento los derechos de:</p>
+<ul>
+  <li><strong>Acceso</strong> a tus datos y a información sobre su tratamiento.</li>
+  <li><strong>Rectificación</strong>: puedes editar tu perfil y tu colección desde la app.</li>
+  <li><strong>Supresión</strong>: desde la app en Perfil → Configuración → «Eliminar cuenta definitivamente», o por correo (ver <a href="delete-account.html">Eliminación de cuenta</a>).</li>
+  <li><strong>Portabilidad</strong>: exporta tu portfolio en CSV o JSON desde Configuración → «Exportar portfolio».</li>
+  <li><strong>Oposición</strong> y <strong>limitación</strong> del tratamiento.</li>
+  <li><strong>Retirar el consentimiento</strong> cuando el tratamiento se base en él, sin que afecte a lo anterior.</li>
+</ul>
+<p>Escríbenos a <a href="mailto:stcgsingularitytcg@gmail.com">stcgsingularitytcg@gmail.com</a> desde el correo de tu cuenta. Responderemos en el plazo de un mes. Si no estás satisfecho, puedes presentar una reclamación ante la <strong>Agencia Española de Protección de Datos</strong> (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
+
+<h2 id="menores">9. Menores</h2>
+<p>SingularityTCG no está dirigida a menores de 14 años. Si tienes menos de 14 años, necesitas el consentimiento de tu madre, padre o tutor para crear una cuenta. Si sabemos que hemos recogido datos de un menor de 14 años sin ese consentimiento, los borraremos.</p>
+
+<h2 id="cambios">10. Cambios en esta política</h2>
+<p>Si cambiamos esta política publicaremos la nueva versión en esta página con su fecha de actualización. Si el cambio es importante te avisaremos en la app o por correo antes de que se aplique.</p>
+
+<h2 id="contacto">11. Contacto</h2>
+<p><strong>Shenchu Jin (SingularityTCG)</strong> · <a href="mailto:stcgsingularitytcg@gmail.com">stcgsingularitytcg@gmail.com</a></p>
+
+<section class="en" id="en" lang="en">
+<h2>Privacy Policy (English summary)</h2>
+<p>The Spanish text above is the binding version. In short:</p>
+<ul>
+  <li><strong>Controller:</strong> Shenchu Jin (SingularityTCG) · <a href="mailto:stcgsingularitytcg@gmail.com">stcgsingularitytcg@gmail.com</a>.</li>
+  <li><strong>Account:</strong> email and password (stored only as a hash by Supabase Auth); optional TOTP two-step verification with 8 single-use recovery codes, stored only as salted hashes (attempts to use them are logged with date and IP for 2 days to limit abuse); optional profile (username, name, bio, profile photo, currency, catalog language).</li>
+  <li><strong>Your data:</strong> portfolios and cards (quantity, edition, condition, grading, purchase price), wishlist (target price, note), price alerts, plan and Google Play subscription identifiers and status (no payment data), daily scan and request counters.</li>
+  <li><strong>Sign-in security:</strong> a SHA-256 hash of a random installation id, device model, last IP address and dates (max. 50 devices, removed after 365 days unused); emails for new-device sign-ins and password, email or 2FA changes.</li>
+  <li><strong>Scanner:</strong> camera and picked images are processed on the device with Google ML Kit text recognition and are never uploaded. Only the text read (number, set code, name) and a 64-bit visual fingerprint are sent to identify the card.</li>
+  <li><strong>On the device:</strong> an offline copy of your data and an encrypted session; Android auto-backup is disabled; exports go where you choose; price alerts are local notifications.</li>
+  <li><strong>Not used:</strong> no ads, no third-party analytics or crash SDKs. A built-in usage metrics module is off by default and cannot currently be turned on.</li>
+  <li><strong>Legal bases (GDPR):</strong> contract, legitimate interest (security, abuse prevention), legal obligation (billing), consent (optional metrics).</li>
+  <li><strong>Processors:</strong> Supabase (hosting, database, auth, storage), Google Play (billing: charges, renewals, taxes, refunds and cancellations), Google (Gmail SMTP). Card images are fetched from third-party image servers. We never sell your data. Transfers outside the EEA rely on standard contractual clauses or the EU-US Data Privacy Framework.</li>
+  <li><strong>Retention:</strong> while your account exists; erased immediately on account deletion, except billing records required by law and internal technical copies (max. 60 days).</li>
+  <li><strong>Rights:</strong> access, rectification, erasure (in the app or by email), portability (CSV/JSON export), objection, restriction, withdrawal of consent, and a complaint to the Spanish DPA (AEPD). The service is not directed at children under 14.</li>
+</ul>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Legal">
+      <a href="privacy.html">Política de Privacidad</a>
+      <a href="terms.html">Términos de Uso</a>
+      <a href="delete-account.html">Eliminación de cuenta</a>
+    </nav>
+    <p>Última actualización: 16 de diciembre de 2026 · Last updated: 16 December 2026</p>
+    <p>SingularityTCG es una app no oficial, no afiliada a Nintendo, Creatures Inc., GAME FREAK inc. ni The Pokémon Company.</p>
+  </div>
+</footer>
+</body>
+</html>
