@@ -1,75 +1,85 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-title-en="Legal information · SingularityTCG">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0F1014">
 <meta name="robots" content="index, follow">
 <title>Información legal · SingularityTCG</title>
 <link rel="icon" type="image/png" href="logo.png">
-<style>
-  :root { --bg: #141519; --panel: #1B1C22; --line: #2A2C35; --text: #F4F4F5; --muted: #A1A1AA; --accent: #E11D48; --accent-soft: #FB7185; }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; overflow-wrap: break-word; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-  header { border-bottom: 1px solid var(--line); }
-  header .wrap { display: flex; align-items: center; gap: 12px; padding-top: 16px; padding-bottom: 16px; }
-  header img { width: 40px; height: 40px; border-radius: 10px; flex: none; }
-  .brand { font-weight: 700; font-size: 1.05rem; color: var(--text); text-decoration: none; margin-right: auto; }
-  main { padding: 8px 0 40px; }
-  h1 { font-size: 1.75rem; line-height: 1.25; margin: 28px 0 6px; }
-  p { margin: 0 0 14px; }
-  a { color: var(--accent-soft); }
-  a:hover { color: #FDA4AF; }
-  .lead { color: var(--muted); margin-bottom: 24px; }
-  .cards { display: grid; gap: 12px; }
-  .card { display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; text-decoration: none; color: var(--text); }
-  .card:hover, .card:focus-visible { border-color: var(--accent); color: var(--text); }
-  .card strong { display: block; font-size: 1.05rem; }
-  .card span { color: var(--muted); font-size: .93rem; }
-  .card em { font-style: normal; color: var(--accent-soft); font-size: .85rem; }
-  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
-  footer .wrap { padding-top: 20px; padding-bottom: 28px; }
-</style>
+<link rel="stylesheet" href="site.css">
+<script src="site.js"></script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <img src="logo.png" alt="" width="40" height="40">
-    <a class="brand" href="index.html">SingularityTCG</a>
+<a class="skip" href="#main"><span data-l="es">Saltar al contenido</span><span data-l="en" lang="en">Skip to content</span></a>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="34" height="34"><span>SingularityTCG</span></a>
+    <div class="switch needs-js" role="group" aria-label="Idioma / Language">
+      <a href="?lang=es" data-set-lang="es" lang="es" aria-current="true" title="Español">ES</a><a href="?lang=en" data-set-lang="en" lang="en" aria-current="false" title="English">EN</a>
+    </div>
+    <nav class="pagenav" aria-label="Legal">
+      <a href="privacy.html"><span data-l="es">Privacidad</span><span data-l="en" lang="en">Privacy</span></a>
+      <a href="terms.html"><span data-l="es">Términos</span><span data-l="en" lang="en">Terms</span></a>
+      <a href="delete-account.html"><span data-l="es">Eliminar cuenta</span><span data-l="en" lang="en">Delete account</span></a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-<h1>Información legal</h1>
-<p class="lead">Documentos de SingularityTCG, la app para escanear, catalogar y valorar cartas Pokémon TCG. Cada página incluye un resumen en inglés · Each page includes an English summary.</p>
+<main id="main">
+<div class="wrap">
 
-<nav class="cards" aria-label="Legal">
-  <a class="card" href="privacy.html">
-    <strong>Política de Privacidad</strong>
-    <span>Qué datos tratamos, para qué, con quién y cuánto tiempo.</span>
-    <em>Privacy Policy</em>
+<div class="hero" id="top">
+  <p class="badge"><time datetime="2026-12-16"><span data-l="es">Última actualización · Diciembre 2026</span><span data-l="en" lang="en">Last updated · December 2026</span></time></p>
+  <h1><span data-l="es">Información legal</span><span data-l="en" lang="en">Legal information</span></h1>
+  <p class="lead"><span data-l="es">Documentos legales de SingularityTCG, la app para escanear, catalogar y valorar cartas Pokémon TCG. Cada documento está disponible en español y en inglés; la versión en español es la vinculante.</span><span data-l="en">Legal documents for SingularityTCG, the app to scan, catalogue and value Pokémon TCG cards. Each document is available in Spanish and English; the Spanish version is the binding one.</span></p>
+</div>
+
+<nav class="linkcards" aria-label="Legal">
+  <a class="card linkcard" href="privacy.html">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+    <strong><span data-l="es">Política de Privacidad</span><span data-l="en" lang="en">Privacy Policy</span></strong>
+    <span class="desc"><span data-l="es">Qué datos tratamos, para qué, con quién y cuánto tiempo.</span><span data-l="en" lang="en">What data we process, why, who with and for how long.</span></span>
+    <span class="go" aria-hidden="true"><span data-l="es">Leer →</span><span data-l="en" lang="en">Read →</span></span>
   </a>
-  <a class="card" href="terms.html">
-    <strong>Términos de Uso</strong>
-    <span>Condiciones del servicio, planes y suscripciones en Google Play.</span>
-    <em>Terms of Use</em>
+  <a class="card linkcard" href="terms.html">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+    <strong><span data-l="es">Términos de Uso</span><span data-l="en" lang="en">Terms of Use</span></strong>
+    <span class="desc"><span data-l="es">Condiciones del servicio, planes y suscripciones en Google Play.</span><span data-l="en" lang="en">Service conditions, plans and Google Play subscriptions.</span></span>
+    <span class="go" aria-hidden="true"><span data-l="es">Leer →</span><span data-l="en" lang="en">Read →</span></span>
   </a>
-  <a class="card" href="delete-account.html">
-    <strong>Eliminación de cuenta</strong>
-    <span>Cómo borrar tu cuenta y tus datos, desde la app o por correo.</span>
-    <em>Account deletion</em>
+  <a class="card linkcard" href="delete-account.html">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></svg></span>
+    <strong><span data-l="es">Eliminación de cuenta</span><span data-l="en" lang="en">Account deletion</span></strong>
+    <span class="desc"><span data-l="es">Cómo borrar tu cuenta y tus datos, desde la app o por correo.</span><span data-l="en" lang="en">How to delete your account and data, in the app or by email.</span></span>
+    <span class="go" aria-hidden="true"><span data-l="es">Leer →</span><span data-l="en" lang="en">Read →</span></span>
   </a>
 </nav>
 
-<p style="margin-top:24px">Contacto · Contact: <a href="mailto:stcgsingularitytcg@gmail.com">stcgsingularitytcg@gmail.com</a></p>
+<div class="card contact">
+  <h3><span data-l="es">Contacto</span><span data-l="en" lang="en">Contact</span></h3>
+  <p><span data-l="es">Para cualquier consulta sobre privacidad, tu cuenta o tu suscripción:</span><span data-l="en" lang="en">For any question about privacy, your account or your subscription:</span></p>
+  <p><a class="mail" href="mailto:stcgsingularitytcg@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>stcgsingularitytcg@gmail.com</a></p>
+</div>
+
+</div>
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <p>Shenchu Jin (SingularityTCG) · Última actualización: 16 de diciembre de 2026</p>
-    <p>SingularityTCG es una app no oficial, no afiliada a Nintendo, Creatures Inc., GAME FREAK inc. ni The Pokémon Company.</p>
+    <div class="foot-top">
+      <a class="foot-brand" href="index.html"><img src="logo.png" alt="" width="28" height="28">SingularityTCG</a>
+      <a class="mail" href="mailto:stcgsingularitytcg@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>stcgsingularitytcg@gmail.com</a>
+    </div>
+    <nav class="foot-nav" aria-label="Legal">
+      <a href="index.html" aria-current="page"><span data-l="es">Información legal</span><span data-l="en" lang="en">Legal information</span></a>
+      <a href="privacy.html"><span data-l="es">Política de Privacidad</span><span data-l="en" lang="en">Privacy Policy</span></a>
+      <a href="terms.html"><span data-l="es">Términos de Uso</span><span data-l="en" lang="en">Terms of Use</span></a>
+      <a href="delete-account.html"><span data-l="es">Eliminación de cuenta</span><span data-l="en" lang="en">Account deletion</span></a>
+    </nav>
+    <p>&copy; 2026 SingularityTCG &middot; Shenchu Jin</p>
+    <p><span data-l="es">SingularityTCG es una app no oficial, no afiliada a Nintendo, Creatures Inc., GAME FREAK inc. ni The Pokémon Company.</span><span data-l="en" lang="en">SingularityTCG is an unofficial app, not affiliated with Nintendo, Creatures Inc., GAME FREAK inc. or The Pokémon Company.</span></p>
   </div>
 </footer>
 </body>

@@ -1,83 +1,79 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-title-en="Account and data deletion · SingularityTCG">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0F1014">
 <meta name="robots" content="index, follow">
 <title>Eliminación de cuenta y datos · SingularityTCG</title>
 <link rel="icon" type="image/png" href="logo.png">
-<style>
-  :root { --bg: #141519; --panel: #1B1C22; --line: #2A2C35; --text: #F4F4F5; --muted: #A1A1AA; --accent: #E11D48; --accent-soft: #FB7185; }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; overflow-wrap: break-word; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-  header { border-bottom: 1px solid var(--line); }
-  header .wrap { display: flex; align-items: center; gap: 12px; padding-top: 16px; padding-bottom: 16px; }
-  header img { width: 40px; height: 40px; border-radius: 10px; flex: none; }
-  .brand { font-weight: 700; font-size: 1.05rem; color: var(--text); text-decoration: none; margin-right: auto; }
-  .lang a { color: var(--muted); text-decoration: none; font-size: .9rem; padding: 4px 2px; }
-  .lang a[aria-current="true"] { color: var(--text); font-weight: 600; }
-  main { padding: 8px 0 40px; }
-  h1 { font-size: 1.75rem; line-height: 1.25; margin: 28px 0 6px; }
-  h2 { font-size: 1.2rem; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
-  h3 { font-size: 1rem; margin: 20px 0 6px; }
-  p, ul, ol { margin: 0 0 14px; }
-  ul, ol { padding-left: 1.3em; }
-  li { margin: 4px 0; }
-  a { color: var(--accent-soft); }
-  a:hover { color: #FDA4AF; }
-  .lead { color: var(--muted); margin-bottom: 20px; }
-  .note { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; padding: 12px 14px; margin: 16px 0; }
-  .table { width: 100%; overflow-x: auto; margin: 0 0 16px; }
-  table { width: 100%; border-collapse: collapse; font-size: .93rem; min-width: 460px; }
-  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
-  th { color: var(--muted); font-weight: 600; }
-  code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .9em; background: var(--panel); padding: 1px 5px; border-radius: 4px; }
-  .en { margin-top: 48px; border-top: 2px solid var(--accent); }
-  .en h2 { border-top: 0; }
-  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
-  footer .wrap { padding-top: 20px; padding-bottom: 28px; }
-  footer nav a { margin-right: 14px; display: inline-block; padding: 4px 0; }
-</style>
+<link rel="stylesheet" href="site.css">
+<script src="site.js"></script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <img src="logo.png" alt="" width="40" height="40">
-    <a class="brand" href="delete-account.html">SingularityTCG</a>
-    <span class="lang"><a href="#top" aria-current="true" lang="es">ES</a> | <a href="#en" lang="en">EN</a></span>
+<a class="skip" href="#main"><span data-l="es">Saltar al contenido</span><span data-l="en" lang="en">Skip to content</span></a>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="34" height="34"><span>SingularityTCG</span></a>
+    <div class="switch" role="group" aria-label="Idioma / Language">
+      <a href="#top" data-set-lang="es" lang="es" aria-current="true" title="Español">ES</a><a href="#en" data-set-lang="en" lang="en" aria-current="false" title="English">EN</a>
+    </div>
+    <nav class="pagenav" aria-label="Legal">
+      <a href="privacy.html"><span data-l="es">Privacidad</span><span data-l="en" lang="en">Privacy</span></a>
+      <a href="terms.html"><span data-l="es">Términos</span><span data-l="en" lang="en">Terms</span></a>
+      <a href="delete-account.html" aria-current="page"><span data-l="es">Eliminar cuenta</span><span data-l="en" lang="en">Delete account</span></a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap" id="top">
-<h1>Eliminación de cuenta y datos</h1>
-<p class="lead">Cómo eliminar tu cuenta de SingularityTCG y todos los datos asociados, qué se borra y qué puede conservarse.</p>
+<main id="main">
+<div class="wrap">
 
-<h2 id="app">1. Desde la app (inmediato)</h2>
-<ol>
-  <li>Abre SingularityTCG e inicia sesión con la cuenta que quieres borrar.</li>
-  <li>Ve a la pestaña <strong>Perfil</strong> y pulsa <strong>Configuración</strong>.</li>
-  <li>En el apartado <strong>Sesión</strong>, pulsa <strong>«Eliminar cuenta definitivamente»</strong>.</li>
-  <li>Lee el aviso «¿Eliminar tu cuenta definitivamente?» y pulsa <strong>Continuar</strong>.</li>
-  <li>En «Confirmación final», pulsa <strong>«Eliminar cuenta definitivamente»</strong>.</li>
-  <li>En «Confirma que eres tú», escribe tu <strong>contraseña actual</strong> o, si tienes activada la verificación en dos pasos, el <strong>código de 6 dígitos</strong> de tu app de autenticación, y vuelve a pulsar «Eliminar cuenta definitivamente». Si has perdido tu app de autenticación, entra primero con uno de tus <strong>códigos de recuperación</strong> («¿Has perdido tu app? Usar código de recuperación»): la verificación en dos pasos se desactiva y podrás confirmar con tu contraseña.</li>
+<div class="hero">
+  <p class="badge"><time datetime="2026-12-16"><span data-l="es">Última actualización · Diciembre 2026</span><span data-l="en" lang="en">Last updated · December 2026</span></time></p>
+  <h1><span data-l="es">Eliminación de cuenta y datos</span><span data-l="en" lang="en">Account and data deletion</span></h1>
+  <p class="lead" data-l="es">Cómo eliminar tu cuenta de SingularityTCG y todos los datos asociados, qué se borra y qué puede conservarse.</p>
+  <p class="lead" data-l="en" lang="en">How to delete your SingularityTCG account and all associated data, what is deleted and what may be kept.</p>
+</div>
+
+<div class="block" data-l="es" id="top">
+
+<nav class="card toc" aria-label="Contenido">
+  <p class="toc-title">Contenido</p>
+  <ol>
+    <li><a href="#app">Desde la app (inmediato)</a></li>
+    <li><a href="#borrado">Qué se borra</a></li>
+    <li><a href="#conserva">Qué puede conservarse</a></li>
+    <li><a href="#correo">Si no puedes acceder a la app</a></li>
+  </ol>
+</nav>
+
+<h2 id="app"><span class="num">1</span>Desde la app (inmediato)</h2>
+<ol class="steps">
+  <li><span class="step-title">Abre SingularityTCG e inicia sesión con la cuenta que quieres borrar.</span></li>
+  <li><span class="step-title">Ve a la pestaña <span class="kbd">Perfil</span> y pulsa <span class="kbd">Configuración</span>.</span></li>
+  <li><span class="step-title">En el apartado <strong>Sesión</strong>, pulsa <span class="kbd">Eliminar cuenta definitivamente</span>.</span></li>
+  <li><span class="step-title">Lee el aviso «¿Eliminar tu cuenta definitivamente?» y pulsa <span class="kbd">Continuar</span>.</span></li>
+  <li><span class="step-title">En «Confirmación final», pulsa <span class="kbd">Eliminar cuenta definitivamente</span>.</span></li>
+  <li><span class="step-title">En «Confirma que eres tú», escribe tu <strong>contraseña actual</strong> o, si tienes activada la verificación en dos pasos, el <strong>código de 6 dígitos</strong> de tu app de autenticación, y pulsa <span class="kbd">Eliminar cuenta</span>.</span>
+    <span class="sub">Si has perdido tu app de autenticación, entra primero con uno de tus <strong>códigos de recuperación</strong> («¿Has perdido tu app? Usar código de recuperación»): la verificación en dos pasos se desactiva y podrás confirmar con tu contraseña.</span></li>
 </ol>
 <p>La cuenta se elimina en ese momento y la app se reinicia sin sesión. Necesitas conexión a internet.</p>
-<div class="note">Antes de borrar, si quieres conservar una copia, exporta tu colección en Configuración → «Exportar portfolio» (JSON) o «Exportar portfolio (CSV)». Después del borrado no podremos recuperarla.</div>
+<div class="note"><span class="label">Antes de borrar</span><p>Si quieres conservar una copia, exporta tu colección en Configuración → «Exportar portfolio» (JSON) o «Exportar portfolio (CSV)». Después del borrado no podremos recuperarla.</p></div>
 <p>No confundas esta opción con <strong>«Limpiar datos de este dispositivo»</strong>, que solo cierra la sesión y borra los datos del teléfono, pero <strong>no</strong> elimina tu cuenta ni tus datos en la nube.</p>
 
-<h2 id="borrado">2. Qué se borra</h2>
+<h2 id="borrado"><span class="num">2</span>Qué se borra</h2>
 <p>Al confirmar, y en este orden:</p>
-<ol>
-  <li><strong>Suscripción:</strong> se borran el identificador y el estado de tu suscripción a Pro que guardamos. <strong>Eliminar la cuenta no cancela una suscripción activa en Google Play</strong>: Google Play gestiona el cobro y la renovación, así que cancélala antes en Google Play → Pagos y suscripciones → Suscripciones (<a href="https://play.google.com/store/account/subscriptions?sku=singularity_pro&amp;package=com.pokemonportfolio.scanner">gestionar en Google Play</a>). La app te lo recuerda en el diálogo de confirmación.</li>
-  <li><strong>Archivos:</strong> se borra tu foto de perfil.</li>
-  <li><strong>Cuenta y datos:</strong> se elimina tu usuario (correo, contraseña y verificación en dos pasos) y, con él, en cascada: perfil, portfolios, cartas de la colección, lista de deseos, alertas de precio, datos de plan y suscripción, dispositivos conocidos, códigos de recuperación de la verificación en dos pasos y registro de sus intentos, contadores de escaneos y de límite de peticiones y cualquier métrica de uso asociada.</li>
-  <li><strong>Tu teléfono:</strong> la app cierra la sesión y borra la base de datos local, las cachés, las capturas y las preferencias de la cuenta.</li>
+<ol class="steps compact">
+  <li><span class="step-title"><strong>Suscripción:</strong> se borran el identificador y el estado de tu suscripción a Pro que guardamos. <strong>Eliminar la cuenta no cancela una suscripción activa en Google Play</strong>: Google Play gestiona el cobro y la renovación, así que cancélala antes en Google Play → Pagos y suscripciones → Suscripciones. La app te lo recuerda en el diálogo de confirmación.</span>
+    <span class="sub"><a class="btn-ghost" href="https://play.google.com/store/account/subscriptions?sku=singularity_pro&amp;package=com.pokemonportfolio.scanner" rel="noopener">Gestionar en Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></span></li>
+  <li><span class="step-title"><strong>Archivos:</strong> se borra tu foto de perfil.</span></li>
+  <li><span class="step-title"><strong>Cuenta y datos:</strong> se elimina tu usuario (correo, contraseña y verificación en dos pasos) y, con él, en cascada: perfil, portfolios, cartas de la colección, lista de deseos, alertas de precio, datos de plan y suscripción, dispositivos conocidos, códigos de recuperación de la verificación en dos pasos y registro de sus intentos, contadores de escaneos y de límite de peticiones y cualquier métrica de uso asociada.</span></li>
+  <li><span class="step-title"><strong>Tu teléfono:</strong> la app cierra la sesión y borra la base de datos local, las cachés, las capturas y las preferencias de la cuenta.</span></li>
 </ol>
 
-<h2 id="conserva">3. Qué puede conservarse</h2>
+<h2 id="conserva"><span class="num">3</span>Qué puede conservarse</h2>
 <ul>
   <li><strong>Pedidos y recibos de Google Play</strong>: los conserva Google según su propia política y la normativa aplicable; nosotros nunca tenemos tus datos de pago.</li>
   <li><strong>Copias técnicas internas</strong> que hacemos antes de operaciones de mantenimiento de la base de datos, que se eliminan automáticamente en un máximo de 60 días, y las copias de seguridad y registros técnicos de nuestro proveedor de alojamiento, durante sus ciclos limitados. No se usan para ningún otro fin.</li>
@@ -86,42 +82,69 @@
   <li>Si la app no pudo completar el borrado local (por ejemplo, porque se cerró), los datos del teléfono desaparecen al desinstalar la app o al borrar sus datos en los ajustes de Android.</li>
 </ul>
 
-<h2 id="correo">4. Si no puedes acceder a la app</h2>
+<h2 id="correo"><span class="num">4</span>Si no puedes acceder a la app</h2>
 <p>Si ya no tienes la app, olvidaste la contraseña y no puedes restablecerla, o perdiste el acceso a tu app de autenticación:</p>
-<ol>
-  <li>Envía un correo a <a href="mailto:stcgsingularitytcg@gmail.com?subject=Eliminar%20mi%20cuenta%20de%20SingularityTCG">stcgsingularitytcg@gmail.com</a> <strong>desde la dirección de correo de tu cuenta</strong>, con el asunto «Eliminar mi cuenta de SingularityTCG».</li>
-  <li>Para proteger tu cuenta comprobaremos que la solicitud es tuya; podemos pedirte que confirmes desde ese correo o que aportes algún dato adicional. Nunca te pediremos la contraseña.</li>
-  <li>Eliminaremos la cuenta y los datos indicados arriba y te lo confirmaremos por correo en un <strong>máximo de 30 días</strong> desde que verifiquemos tu identidad.</li>
+<ol class="steps">
+  <li><span class="step-title">Envía un correo <strong>desde la dirección de correo de tu cuenta</strong>, con el asunto «Eliminar mi cuenta de SingularityTCG».</span>
+    <span class="sub"><a class="mail" href="mailto:stcgsingularitytcg@gmail.com?subject=Eliminar%20mi%20cuenta%20de%20SingularityTCG"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>stcgsingularitytcg@gmail.com</a></span></li>
+  <li><span class="step-title">Para proteger tu cuenta comprobaremos que la solicitud es tuya; podemos pedirte que confirmes desde ese correo o que aportes algún dato adicional. Nunca te pediremos la contraseña.</span></li>
+  <li><span class="step-title">Eliminaremos la cuenta y los datos indicados arriba y te lo confirmaremos por correo en un <strong>máximo de 30 días</strong> desde que verifiquemos tu identidad.</span></li>
 </ol>
 <p>Puedes usar la misma vía para pedir que borremos solo algunos datos sin eliminar la cuenta. Más información en la <a href="privacy.html">Política de Privacidad</a>.</p>
 
-<section class="en" id="en" lang="en">
-<h2>Account and data deletion (English)</h2>
-<h3>In the app (immediate)</h3>
-<ol>
-  <li>Sign in, open the <strong>Profile</strong> tab and tap <strong>Settings</strong>.</li>
-  <li>Tap <strong>Permanently delete account</strong>, then <strong>Continue</strong>, and confirm again with <strong>Permanently delete account</strong>.</li>
-  <li>In <strong>Confirm it is you</strong>, enter your current password, or the 6-digit code from your authenticator app if two-step verification is on.</li>
+</div>
+
+<section class="block en" id="en" lang="en" data-l="en">
+
+<div class="note">
+  <span class="label">English version</span>
+  <p>The Spanish version is the binding text. <a href="#top" data-set-lang="es" lang="es">Leer en español</a></p>
+</div>
+
+<h2 id="en-app"><span class="num">1</span>In the app (immediate)</h2>
+<ol class="steps">
+  <li><span class="step-title">Sign in, open the <span class="kbd">Profile</span> tab and tap <span class="kbd">Settings</span>.</span></li>
+  <li><span class="step-title">In the <strong>Session</strong> section, tap <span class="kbd">Permanently delete account</span>.</span></li>
+  <li><span class="step-title">Read the warning and tap <span class="kbd">Continue</span>.</span></li>
+  <li><span class="step-title">In “Final confirmation”, tap <span class="kbd">Permanently delete account</span> again.</span></li>
+  <li><span class="step-title">In “Confirm it is you”, enter your <strong>current password</strong>, or the <strong>6-digit code</strong> from your authenticator app if two-step verification is on, and tap <span class="kbd">Delete account</span>.</span>
+    <span class="sub">Lost your authenticator app? Sign in first with one of your <strong>recovery codes</strong> (“Lost your app? Use a recovery code”): two-step verification is turned off and you can then confirm with your password.</span></li>
 </ol>
-<p>“Clear this device’s data” only signs you out and wipes the phone; it does not delete your account. Export your portfolio first if you want a copy.</p>
-<h3>What is deleted</h3>
-<p>Your stored subscription identifier and status are deleted. <strong>Deleting your account does not cancel an active Google Play subscription</strong>: cancel it first in Google Play → Payments &amp; subscriptions → Subscriptions (<a href="https://play.google.com/store/account/subscriptions?sku=singularity_pro&amp;package=com.pokemonportfolio.scanner">manage in Google Play</a>). Your profile photo is removed; your account (email, password, 2FA) is deleted together with your profile, portfolios, collection, wishlist, price alerts, plan and subscription data, known devices and usage counters. The app then wipes all local data on the phone.</p>
-<h3>What may remain</h3>
+<p>“Clear this device’s data” only signs you out and wipes the phone; it does not delete your account.</p>
+<div class="note"><span class="label">Before you delete</span><p>Export your portfolio first if you want a copy.</p></div>
+
+<h2 id="en-deleted"><span class="num">2</span>What is deleted</h2>
+<p>Your stored subscription identifier and status are deleted. <strong>Deleting your account does not cancel an active Google Play subscription</strong>: cancel it first in Google Play → Payments &amp; subscriptions → Subscriptions.</p>
+<p><a class="btn-ghost" href="https://play.google.com/store/account/subscriptions?sku=singularity_pro&amp;package=com.pokemonportfolio.scanner" rel="noopener">Manage in Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
+<p>Your profile photo is removed; your account (email, password, 2FA) is deleted together with your profile, portfolios, collection, wishlist, price alerts, plan and subscription data, known devices and usage counters. The app then wipes all local data on the phone.</p>
+
+<h2 id="en-remains"><span class="num">3</span>What may remain</h2>
 <p>Google Play orders and receipts, kept by Google under its own policy (we never hold your payment details); internal technical database copies (deleted within 60 days) and hosting provider backups and logs for their limited cycles; files you exported yourself; emails already sent to you.</p>
-<h3>No access to the app?</h3>
-<p>Email <a href="mailto:stcgsingularitytcg@gmail.com?subject=Delete%20my%20SingularityTCG%20account">stcgsingularitytcg@gmail.com</a> from your account's email address. We will verify that the request is yours (we never ask for your password) and delete the account within <strong>30 days at most</strong>.</p>
+
+<h2 id="en-email"><span class="num">4</span>No access to the app?</h2>
+<p>Email us from your account's email address:</p>
+<p><a class="mail" href="mailto:stcgsingularitytcg@gmail.com?subject=Delete%20my%20SingularityTCG%20account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>stcgsingularitytcg@gmail.com</a></p>
+<p>We will verify that the request is yours (we never ask for your password) and delete the account within <strong>30 days at most</strong>.</p>
+
 </section>
+
+</div>
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Legal">
-      <a href="privacy.html">Política de Privacidad</a>
-      <a href="terms.html">Términos de Uso</a>
-      <a href="delete-account.html">Eliminación de cuenta</a>
+    <div class="foot-top">
+      <a class="foot-brand" href="index.html"><img src="logo.png" alt="" width="28" height="28">SingularityTCG</a>
+      <a class="mail" href="mailto:stcgsingularitytcg@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>stcgsingularitytcg@gmail.com</a>
+    </div>
+    <nav class="foot-nav" aria-label="Legal">
+      <a href="index.html"><span data-l="es">Información legal</span><span data-l="en" lang="en">Legal information</span></a>
+      <a href="privacy.html"><span data-l="es">Política de Privacidad</span><span data-l="en" lang="en">Privacy Policy</span></a>
+      <a href="terms.html"><span data-l="es">Términos de Uso</span><span data-l="en" lang="en">Terms of Use</span></a>
+      <a href="delete-account.html" aria-current="page"><span data-l="es">Eliminación de cuenta</span><span data-l="en" lang="en">Account deletion</span></a>
     </nav>
-    <p>Última actualización: 16 de diciembre de 2026 · Last updated: 16 December 2026</p>
-    <p>SingularityTCG es una app no oficial, no afiliada a Nintendo, Creatures Inc., GAME FREAK inc. ni The Pokémon Company.</p>
+    <p>&copy; 2026 SingularityTCG &middot; Shenchu Jin</p>
+    <p><span data-l="es">SingularityTCG es una app no oficial, no afiliada a Nintendo, Creatures Inc., GAME FREAK inc. ni The Pokémon Company.</span><span data-l="en" lang="en">SingularityTCG is an unofficial app, not affiliated with Nintendo, Creatures Inc., GAME FREAK inc. or The Pokémon Company.</span></p>
   </div>
 </footer>
 </body>
